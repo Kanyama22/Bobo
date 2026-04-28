@@ -3,7 +3,7 @@ import { ArrowRight, Bike as Moto, Clock } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
-import heroBg from "@/assets/hero-bg-fruits.jpg";
+
 
 const heroSlides = [
   { src: "/products/mango.jpg", alt: "Mangues mûres" },
@@ -23,10 +23,9 @@ export const Hero = () => {
 
   return (
     <section className="relative overflow-hidden bg-paper">
-      {/* Background fruits image */}
+      {/* Background fruits image personnalisée */}
       <div
-        className="pointer-events-none absolute inset-0 bg-cover bg-center opacity-30"
-        style={{ backgroundImage: `url(${heroBg})` }}
+        className="pointer-events-none absolute inset-0 bg-cover bg-center opacity-40 hero-fruits-bg"
         aria-hidden="true"
       />
       <div
@@ -63,10 +62,6 @@ export const Hero = () => {
           </div>
 
           <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4 text-sm text-muted-foreground">
-            <div className="flex items-center gap-2">
-              <Moto className="h-4 w-4 text-accent" />
-              Livraison moto offerte dès 35€
-            </div>
             <div className="flex items-center gap-2">
               <Clock className="h-4 w-4 text-leaf" />
               Créneau 2h, suivi en direct

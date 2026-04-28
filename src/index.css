@@ -141,7 +141,7 @@ All colors MUST be HSL.
   .shadow-glow { box-shadow: var(--shadow-glow); }
   .transition-smooth { transition: var(--transition-smooth); }
 
-  .text-balance { text-wrap: balance; }
+  /* .text-balance { text-wrap: balance; }  Non supporté sur Chrome < 114 */
 
   /* Subtle warm grain on dark surfaces */
   .bg-paper {
@@ -150,4 +150,14 @@ All colors MUST be HSL.
       radial-gradient(hsl(40 35% 92% / 0.04) 1px, transparent 1px);
     background-size: 22px 22px;
   }
+}
+
+/* Image de fond fruits pour le Hero */
+.hero-fruits-bg {
+  background-image: url('/assets/fruits-bg.jpg');
+}
+
+/* Image de fond pour le bandeau Contact */
+.contact-hero-bg {
+  background-image: url('/public/products/bg-contact.jpg'), linear-gradient(to right, #22c55eCC, #fbbf24CC);
 }

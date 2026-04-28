@@ -6,7 +6,7 @@ import { Process } from "@/components/Process";
 import { Delivery } from "@/components/Delivery";
 import { Producers } from "@/components/Producers";
 import { Newsletter } from "@/components/Newsletter";
-import { Footer } from "@/components/Footer";
+
 
 const Index = () => {
   return (
@@ -21,7 +21,6 @@ const Index = () => {
         <Producers />
         <Newsletter />
       </main>
-      <Footer />
     </div>
   );
 };

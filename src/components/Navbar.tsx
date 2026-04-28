@@ -6,9 +6,9 @@ import { useCart } from "@/hooks/useCart";
 import { useAuth } from "@/hooks/useAuth";
 
 const links = [
-  { label: "Boutique", href: "#catalogue" },
-  { label: "Comment ça marche", href: "#process" },
-  { label: "Producteurs", href: "#producteurs" },
+  { label: "Accueil", href: "/" },
+  { label: "Boutique", href: "/catalogue" },
+  { label: "Comment ça marche", href: "/process" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -64,7 +64,7 @@ export const Navbar = () => {
             )}
           </Button>
           {user ? (
-            <Button variant="cream" size="default" className="hidden rounded-full md:inline-flex" asChild>
+            <Button variant="hero" size="default" className="hidden rounded-full md:inline-flex text-orange-500 border-orange-500 hover:bg-orange-50 focus:ring-orange-500" asChild>
               <Link to="/account">
                 <User className="h-4 w-4" />
                 Mon compte

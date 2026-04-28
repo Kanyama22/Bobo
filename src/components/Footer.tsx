@@ -15,16 +15,9 @@ export const Footer = () => {
               Livraison de fruits et légumes  frais, importante et locaux et de saison,  cueillis chez nos producteurs,  déposés à votre porte
             </p>
             <div className="mt-6 flex gap-3">
-              {[Instagram, Facebook, Mail].map((Icon, i) => (
-                <a
-                  key={i}
-                  href="#"
-                  className="grid h-10 w-10 place-items-center rounded-full border border-border text-muted-foreground transition-smooth hover:border-foreground hover:text-foreground"
-                  aria-label="Réseau social"
-                >
-                  <Icon className="h-4 w-4" />
-                </a>
-              ))}
+              <a href="#" className="grid h-10 w-10 place-items-center rounded-full border border-border text-muted-foreground transition-smooth hover:border-foreground hover:text-foreground" aria-label="Instagram"><Instagram className="h-4 w-4" /></a>
+              <a href="#" className="grid h-10 w-10 place-items-center rounded-full border border-border text-muted-foreground transition-smooth hover:border-foreground hover:text-foreground" aria-label="Facebook"><Facebook className="h-4 w-4" /></a>
+              <a href="mailto:bobomarket229@gmail.com" className="grid h-10 w-10 place-items-center rounded-full border border-border text-muted-foreground transition-smooth hover:border-foreground hover:text-foreground" aria-label="Mail"><Mail className="h-4 w-4" /></a>
             </div>
           </div>
 
@@ -32,7 +25,6 @@ export const Footer = () => {
             <p className="font-display text-lg">Bobo-Market</p>
             <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
               <li><a href="#catalogue" className="hover:text-foreground">Catalogue</a></li>
-              <li><a href="#producteurs" className="hover:text-foreground">Producteurs</a></li>
               <li><a href="#process" className="hover:text-foreground">Livraison</a></li>
               <li><a href="#" className="hover:text-foreground">Recettes</a></li>
             </ul>

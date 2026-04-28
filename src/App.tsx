@@ -10,9 +10,13 @@ import Checkout from "./pages/Checkout.tsx";
 import Account from "./pages/Account.tsx";
 import Admin from "./pages/Admin.tsx";
 import Contact from "./pages/Contact.tsx";
+import CataloguePage from "./pages/Catalogue.tsx";
+import ProcessPage from "./pages/Process.tsx";
 import { AuthProvider } from "@/hooks/useAuth";
 import { CartProvider } from "@/hooks/useCart";
 import { CartDrawer } from "@/components/CartDrawer";
+
+import { Footer } from "@/components/Footer";
 
 const queryClient = new QueryClient();
 
@@ -24,16 +28,23 @@ const App = () => (
       <BrowserRouter>
         <AuthProvider>
           <CartProvider>
-            <Routes>
-              <Route path="/" element={<Index />} />
-              <Route path="/auth" element={<Auth />} />
-              <Route path="/checkout" element={<Checkout />} />
-              <Route path="/account" element={<Account />} />
-              <Route path="/admin" element={<Admin />} />
-              <Route path="/contact" element={<Contact />} />
-              {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
-              <Route path="*" element={<NotFound />} />
-            </Routes>
+            <div className="min-h-screen flex flex-col bg-background text-foreground">
+              <div className="flex-1 flex flex-col">
+                <Routes>
+                  <Route path="/" element={<Index />} />
+                  <Route path="/auth" element={<Auth />} />
+                  <Route path="/checkout" element={<Checkout />} />
+                  <Route path="/account" element={<Account />} />
+                  <Route path="/admin" element={<Admin />} />
+                  <Route path="/contact" element={<Contact />} />
+                  <Route path="/catalogue" element={<CataloguePage />} />
+                  <Route path="/process" element={<ProcessPage />} />
+                  {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
+                  <Route path="*" element={<NotFound />} />
+                </Routes>
+              </div>
+              <Footer />
+            </div>
             <CartDrawer />
           </CartProvider>
         </AuthProvider>
