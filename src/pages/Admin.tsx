@@ -97,7 +97,7 @@ const Admin = () => {
         "id, order_number, status, customer_name, phone, commune, address, delivery_slot, payment_method, total_cdf, created_at, order_items(id, product_name, quantity, line_total_cdf)"
       )
       .order("created_at", { ascending: false });
-    setOrders((data ?? []) as AdminOrder[];
+    setOrders((data ?? []) as AdminOrder[]);
     setBusy(false);
   };
 
