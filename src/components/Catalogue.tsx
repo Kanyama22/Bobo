@@ -17,7 +17,7 @@ type Product = {
   stock: number;
 };
 
-const categories = ["Tout", "De saison", "Tropical", "Bio", "Bestsellers"];
+const categories = ["Tout", "fruits", "legumes"];
 
 export const Catalogue = () => {
   const [products, setProducts] = useState<Product[]>([]);
@@ -49,22 +49,20 @@ export const Catalogue = () => {
   };
 
   return (
-    <section id="catalogue" className="relative bg-background py-24 lg:py-32">
+    <section id="catalogue" className="relative bg-background pt-2 pb-24 lg:pt-6 lg:pb-32">
       <div className="container">
-        <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-          <div className="max-w-2xl">
-            <p className="text-sm uppercase tracking-[0.25em] text-accent">Notre verger</p>
-            <h2 className="mt-3 text-balance text-4xl sm:text-5xl lg:text-6xl">
-              Le marché du jour, <em className="text-leaf not-italic">livré à Kinshasa.</em>
-            </h2>
-          </div>
-          <p className="max-w-md text-muted-foreground">
-            Selon les arrivages de nos producteurs sud africain et locaux du congo central,  du kivu et de l’Équateur...
+        <div className="flex flex-col items-center text-center gap-3 mb-2">
+          <p className="text-sm uppercase tracking-[0.25em] text-accent">Notre verger</p>
+          <h2 className="mt-3 text-balance text-4xl sm:text-5xl lg:text-6xl">
+            Le marché du jour, <em className="text-leaf not-italic">livré à Kinshasa.</em>
+          </h2>
+          <p className="max-w-md text-muted-foreground mx-auto">
+            Selon les arrivages de nos producteurs sud africain et locaux du Congo Central, du Kivu et de l’Équateur...
           </p>
         </div>
 
         {/* Filters */}
-        <div className="mt-10 flex flex-wrap gap-2">
+        <div className="mt-2 flex flex-wrap gap-2 justify-center">
           {categories.map((cat, i) => (
             <button
               key={cat}

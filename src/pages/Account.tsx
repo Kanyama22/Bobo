@@ -76,7 +76,7 @@ const Account = () => {
           <div className="flex gap-2">
             {isAdmin && (
               <Button variant="cream" asChild>
-                <Link to="/admin">Espace admin</Link>
+                <Link to="/admin" className="text-green-600 font-semibold">Espace admin</Link>
               </Button>
             )}
             <Button variant="ghost" onClick={() => signOut().then(() => navigate("/"))}>

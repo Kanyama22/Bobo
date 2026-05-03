@@ -36,7 +36,7 @@ export const Hero = () => {
       <div className="pointer-events-none absolute -left-24 top-32 h-72 w-72 rounded-full bg-leaf/20 blur-3xl" />
       <div className="pointer-events-none absolute -right-20 bottom-10 h-80 w-80 rounded-full bg-accent/15 blur-3xl" />
 
-      <div className="container relative grid gap-12 py-16 md:grid-cols-12 md:gap-8 md:py-24 lg:py-32">
+      <div className="container relative grid gap-8 py-10 md:grid-cols-12 md:gap-6 md:py-14 lg:py-20">
         {/* Copy */}
         <div className="md:col-span-6 lg:col-span-7 flex flex-col justify-center animate-fade-up">
           <h1 className="text-balance text-5xl leading-[1.05] sm:text-6xl lg:text-7xl">
@@ -97,7 +97,7 @@ export const Hero = () => {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-leaf opacity-60" />
                 <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-leaf" />
               </span>
-              <span className="font-medium">12 fruits de saison aujourd'hui</span>
+              <span className="font-medium text-orange-500">12 fruits de saison aujourd'hui</span>
             </div>
           </div>
 
@@ -110,16 +110,16 @@ export const Hero = () => {
       </div>
 
       {/* Marquee */}
-      <div className="border-y border-border/60 bg-card/60 py-4 overflow-hidden">
-        <div className="flex animate-[spin-slow_40s_linear_infinite] items-center gap-12 whitespace-nowrap text-sm uppercase tracking-[0.25em] text-muted-foreground">
+      <div className="border-y border-border/60 bg-card/60 py-2 overflow-hidden">
+        <div className="flex animate-marquee items-center gap-12 whitespace-nowrap text-sm uppercase tracking-[0.25em] text-muted-foreground">
           {Array.from({ length: 2 }).map((_, i) => (
             <div key={i} className="flex items-center gap-12">
-              <span>🍓 Fraises de Plougastel</span>
-              <span>🥭 Mangues mûries à point</span>
-              <span>🍊 Oranges de Sicile</span>
-              <span>🍍 Ananas extra sweet</span>
-              <span>🍇 Raisin muscat</span>
-              <span>🥝 Kiwi de l'Adour</span>
+              <span className="inline-block animate-marquee-item">🍓 Fraises de Plougastel</span>
+              <span className="inline-block animate-marquee-item">🥭 Mangues mûries à point</span>
+              <span className="inline-block animate-marquee-item">🍊 Oranges de Sicile</span>
+              <span className="inline-block animate-marquee-item">🍍 Ananas extra sweet</span>
+              <span className="inline-block animate-marquee-item">🍇 Raisin muscat</span>
+              <span className="inline-block animate-marquee-item">🥝 Kiwi de l'Adour</span>
             </div>
           ))}
         </div>

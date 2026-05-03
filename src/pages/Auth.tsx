@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { z } from "zod";
-import { Apple, ArrowLeft, Loader2 } from "lucide-react";
+import { ArrowLeft, Loader2 } from "lucide-react";
+import logo from "@/assets/logo.jpeg";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
 import { Button } from "@/components/ui/button";
@@ -101,8 +102,8 @@ const Auth = () => {
 
       <div className="container flex flex-col items-center pb-16">
         <Link to="/" className="flex items-center gap-2 font-display text-3xl">
-          <span className="grid h-10 w-10 place-items-center rounded-full gradient-citrus text-accent-foreground shadow-card">
-            <Apple className="h-5 w-5" strokeWidth={2.5} />
+          <span className="grid h-10 w-10 place-items-center rounded-full bg-white shadow-card border border-border">
+            <img src={logo} alt="Logo Bobo-Market" className="h-8 w-8 rounded-full object-cover" />
           </span>
           Bobo<span className="text-accent">·</span>Market
         </Link>
